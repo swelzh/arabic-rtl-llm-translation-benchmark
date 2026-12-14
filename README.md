@@ -24,6 +24,11 @@ Standard machine translation metrics (like raw BLEU) rarely catch the failures t
 │   ├── persian-rtl-tech-docs.md            # Persian (فارسی) ZWNJ + RTL technical docs prompt
 │   ├── ollama-local-bilingual.md           # Low-latency prompt tuned for local 7B–14B Ollama models
 │   └── youtube-dual-subtitles.md           # Concise SRT/YouTube bilingual subtitle prompt
+├── enterprise/
+│   ├── gpo-deployment-policies.md          # Chrome/Edge/Firefox Enterprise GPO JSON & Saudi/UAE PDPL guide
+│   └── glossaries/
+│       ├── saudi-gcc-pdpl-islamic-finance.csv  # Saudi Vision 2030, SDAIA PDPL, SAMA, ZATCA, Islamic finance CSV
+│       └── gulf-medical-smle-clinical.csv      # Gulf medical schools & SMLE/USMLE bilingual clinical CSV
 └── eval/
     └── run_benchmark.py                    # Zero-dependency Python 3 evaluator for Ollama & OpenAI-compatible APIs
 ```
@@ -63,6 +68,13 @@ OPENAI_BASE_URL="https://openrouter.ai/api/v1" OPENAI_API_KEY="your-key" python3
 | **RTL Script Presence** | Confirms Arabic/Persian script output (`U+0600–U+06FF`) for RTL targets (`ar`, `fa`). |
 | **BiDi Bracket Balance** | Detects unbalanced `()`, `[]`, `{}` caused by mixed LTR/RTL token collisions. |
 | **Zero-Preamble Compliance** | Flags conversational preambles that break inline webpage/subtitle rendering. |
+
+## Enterprise PDPL, GPO Deployment & GCC Glossaries
+
+Evaluating AI translation for a company, hospital, bank, or university in Saudi Arabia / UAE / MENA? See [`enterprise/gpo-deployment-policies.md`](enterprise/gpo-deployment-policies.md) for:
+- Copy-ready **Google Chrome**, **Microsoft Edge**, and **Firefox Enterprise** silent force-install policies (`ExtensionInstallForcelist` / `policies.json`)
+- Open MIT CSV starter glossaries for [Saudi Vision 2030 / SDAIA PDPL / Islamic Finance](enterprise/glossaries/saudi-gcc-pdpl-islamic-finance.csv) and [Gulf Medical Schools / SMLE](enterprise/glossaries/gulf-medical-smle-clinical.csv)
+- Links to the downloadable 16-item [Arabic SDAIA PDPL IT Security Checksheet (CSV)](https://deeptranslate.ai/api/security-checksheet?lang=ar&format=csv) and [DeepTranslate for Teams & Company Licensing (SAR/AED/USD ROI)](https://deeptranslate.ai/ar/for-teams)
 
 ## Reference Implementation
 
